@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ИИ-монтажёр: эффекты за спиной</title>
+<style>
+  :root{--bg:#0f0f12;--card:#1a1a20;--txt:#f2f2f2;--mut:#a3a3ad;--acc:#ffd400}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+  h1{font-size:28px;line-height:1.2;margin:8px 0 6px}
+  h2{font-size:21px;margin:40px 0 12px}
+  p{margin:6px 0 12px;color:var(--mut)}
+  .vitrina{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
+  .vitrina video{width:300px;max-width:100%;border-radius:16px;background:#000}
+  .vitrina ul{flex:1;min-width:260px;margin:0;padding-left:18px;color:var(--mut)}
+  .vitrina li{margin:6px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+  .card{background:var(--card);border-radius:16px;padding:10px 10px 14px}
+  .card video{width:100%;border-radius:12px;background:#000;aspect-ratio:9/16}
+  .card b{display:block;margin:10px 4px 2px;font-size:17px}
+  .card span{display:block;margin:0 4px;color:var(--mut);font-size:14px}
+  .acc{color:var(--acc)}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  td,th{border-bottom:1px solid #2a2a33;padding:8px 6px;text-align:left;vertical-align:top}
+  th{color:var(--mut);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <h1>ИИ-монтажёр: эффекты <span class="acc">за спиной</span></h1>
+  <p>Наш монтаж научился вырезать человека из кадра. Теперь надпись, карточки, лента или новый фон встают у тебя за спиной, а ты остаёшься поверх. Всё делается на компьютере, без подписок и программ монтажа. Исходник: дорожка двойника из рилса 14 «5 вещей».</p>
+
+  <h2>Витрина: все 5 эффектов подряд, 24 секунды</h2>
+  <div class="vitrina">
+    <video src="vitrina-effektov.mp4" poster="vitrina-effektov.jpg" controls playsinline preload="none"></video>
+    <ul>
+      <li>Каждый эффект срабатывает на нужном слове. Время слов берётся из твоей речи.</li>
+      <li>Человек вырезается моделью RobustVideoMatting. Край волос не мерцает, ореола нет.</li>
+      <li>Один эффект на кусок 4–6 секунд, как у них в витрине.</li>
+    </ul>
+  </div>
+
+  <h2>Эффекты по одному</h2>
+  <div class="grid">
+    <div class="card"><video src="1-nadpis.mp4" poster="1-nadpis.jpg" controls playsinline preload="none"></video>
+      <b>1. Надпись за спиной</b><span>«5 ВЕЩЕЙ» → «НИКОГДА» → «НЕЙРОСЕТИ» выскакивают за головой на этих словах</span></div>
+    <div class="card"><video src="2-kartochki.mp4" poster="2-kartochki.jpg" controls playsinline preload="none"></video>
+      <b>2. Карточки из-за спины</b><span>паспорт, СНИЛС и карта выезжают из-за плеч и головы на словах «паспорт, СНИЛС, карт»</span></div>
+    <div class="card"><video src="3-fon.mp4" poster="3-fon.jpg" controls playsinline preload="none"></video>
+      <b>3. Смена фона</b><span>на «безопасности» вспышка, и студия сменяется цифровым фоном</span></div>
+    <div class="card"><video src="4-rostomer.mp4" poster="4-rostomer.jpg" controls playsinline preload="none"></video>
+      <b>4. Ростомер и стоп-кадр</b><span>за спиной ростомер, вспышка на «чужой сервис», в конце ч/б стоп-кадр с табличкой</span></div>
+    <div class="card"><video src="5-lenta.mp4" poster="5-lenta.jpg" controls playsinline preload="none"></video>
+      <b>5. Лента рилсов за спиной</b><span>за спиной едет лента твоих рилсов, на «данные» встаёт кодовое слово</span></div>
+  </div>
+
+  <h2>Сравнение с монтажёром со ссылки</h2>
+  <table>
+    <tr><th>Что</th><th>У них</th><th>У нас сейчас</th></tr>
+    <tr><td>Паузы, дубли, субтитры, музыка</td><td>есть</td><td>есть</td></tr>
+    <tr><td>Надпись или выпуск за спиной</td><td>есть</td><td>есть (эффекты 1 и 5)</td></tr>
+    <tr><td>Предметы выезжают из-за человека</td><td>есть</td><td>есть (эффект 2)</td></tr>
+    <tr><td>Смена фона / локации</td><td>есть</td><td>есть (эффект 3)</td></tr>
+    <tr><td>Ростомер, вспышка, стоп-кадр</td><td>есть</td><td>есть (эффект 4)</td></tr>
+    <tr><td>Лента Инстаграма за спиной</td><td>есть</td><td>есть (эффект 5)</td></tr>
+    <tr><td>Мел на доске, рукописные формулы</td><td>есть</td><td>пока нет</td></tr>
+    <tr><td>Картинки по взмаху руки</td><td>есть</td><td>пока по слову, не по жесту</td></tr>
+    <tr><td>Ролик без лица, копия стиля чужого монтажа</td><td>нет</td><td>есть</td></tr>
+  </table>
+</main>
+</body>
+</html>
